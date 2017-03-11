@@ -9,16 +9,27 @@ Whether you want to host a fun party, celebrate a birthday or another special oc
 
 **Ingredients list:**
 1 3/4 flour (not self-rising)
+
 1 1/4 cups unbleached all-purpose flour
+
 2 cups sugar
+
 1 tbsp. baking powder
+
 3/4 tsp. salt
+
 4 sticks unsalted cubed butter
+
 4 large eggs
+
 1 cup whole milk
+
 1 tsp. pure vanilla extract
+
 6 cups confectioners' sugar
+
 1/2 cup milk.
+
 2 tsp. vanilla extract
 
 
