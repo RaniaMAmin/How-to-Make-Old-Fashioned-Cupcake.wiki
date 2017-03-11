@@ -96,4 +96,4 @@ Whether you want to host a fun party, celebrate a birthday or another special oc
 
 
 
-***^-^ Enjoy the Cupcake with cup of tea ^-^***
+***^-^ Bon appetit the Cupcake with cup of tea ^-^***
