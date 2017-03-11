@@ -1,5 +1,6 @@
-# **Welcome to the How-to-Make-Old-Fashioned-Cupcake wiki**
+# **How to Make Old Fashioned Cupcake**
 
+**^-^ WELCOME ^-^**
 
 Cupcakes are a delicious and rich dessert, and they're perfect for almost any occasion. 
 Whether you want to host a fun party, celebrate a birthday or another special occasion, or if you just want to enjoy a delicious treat for the fun of it, then cupcakes are the food for you.
@@ -12,7 +13,8 @@ Whether you want to host a fun party, celebrate a birthday or another special oc
 **Total time:** 35-45 minutes
 
 
-### **Ingredients list:**
+## **Ingredients list:**
+
 1 3/4 flour (not self-rising)
 
 1 1/4 cups unbleached all-purpose flour
