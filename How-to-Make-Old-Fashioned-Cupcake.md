@@ -38,3 +38,9 @@ Whether you want to host a fun party, celebrate a birthday or another special oc
 2 tsp. vanilla extract
 
 
+**Baking Old Fashioned Cupcakes**
+
+**Step 1:** Preheat your oven to 325⁰ F (162⁰ C). 
+
+
+
