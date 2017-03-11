@@ -1,4 +1,4 @@
-**Welcome to the How-to-Make-Old-Fashioned-Cupcake wiki!**
+# **Welcome to the How-to-Make-Old-Fashioned-Cupcake wiki**
 
 
 Cupcakes are a delicious and rich dessert, and they're perfect for almost any occasion. 
@@ -12,7 +12,7 @@ Whether you want to host a fun party, celebrate a birthday or another special oc
 **Total time:** 35-45 minutes
 
 
-**Ingredients list:**
+### **Ingredients list:**
 1 3/4 flour (not self-rising)
 
 1 1/4 cups unbleached all-purpose flour
@@ -38,7 +38,7 @@ Whether you want to host a fun party, celebrate a birthday or another special oc
 2 tsp. vanilla extract
 
 
-**Baking Old Fashioned Cupcakes**
+## **Baking Old Fashioned Cupcakes**
 
 **Step 1:** Preheat your oven to 325⁰ F (162⁰ C). 
 
