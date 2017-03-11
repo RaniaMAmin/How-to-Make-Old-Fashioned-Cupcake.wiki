@@ -66,4 +66,4 @@ Whether you want to host a fun party, celebrate a birthday or another special oc
 
 **Step 12:** Enjoy these tasty cupcakes any time at room temperature.
 
-****Enjoy with the Cupcake with cup of tea ^-^****
+***Enjoy with the Cupcake with cup of tea ^-^***
